@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter Variable", sans-serif;
+
+  --color-primary: #7c3aed;
+  --color-secondary: #2563eb;
+  --color-background: #f8fafc;
+  --color-darkbg: #0f172a;
+  --color-darkcard: #1e293b;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+/* Comfortable global typography */
+body {
+  font-family: "Inter Variable", sans-serif;
+  line-height: 1.5;
+}
+
+/* Custom text selection */
+::selection {
+  background-color: #7c3aed;
+  color: white;
+}
+
+/* Keyboard navigation */
+:focus-visible {
+  outline: 3px solid #a78bfa;
+  outline-offset: 4px;
+}
+
+/* Custom scrollbar for supported browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a78bfa;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+}
